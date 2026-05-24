@@ -1,8 +1,8 @@
 {
-  "name": "kt-3",
+  "name": "last-kt",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "main.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
